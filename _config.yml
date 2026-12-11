@@ -10,7 +10,7 @@ description: >
 footer_text: 
 keywords: Christina Maschmann, econometrics, panel data, Lund University.
 lang: en
-icon: ⚛️
+icon: favicon.svg
 url: https://christinamaschmann.github.io
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
